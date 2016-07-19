@@ -1,0 +1,4 @@
+{
+    "Keys": ["rtlfmradio"],
+    "Services": ["org.qt-project.qt.radio"]
+}
