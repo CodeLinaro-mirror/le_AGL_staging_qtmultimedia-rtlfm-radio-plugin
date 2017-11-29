@@ -2,5 +2,5 @@
 host=gerrit.automotivelinux.org
 port=29418
 project=staging/qtmultimedia-rtlfm-radio-plugin
-defaultbranch=master
+defaultbranch=eel
 
